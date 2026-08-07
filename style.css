@@ -1,0 +1,407 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+
+}
+
+
+
+.container {
+
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+
+}
+
+
+
+header {
+
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+
+
+header h1 {
+
+    font-size: 32px;
+    color: #2563eb;
+
+}
+
+
+header p {
+
+    color: #666;
+    margin-top: 8px;
+
+}
+
+
+
+
+
+
+/* Dashboard Cards */
+
+
+.stats {
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+
+}
+
+
+
+.card {
+
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    text-align: center;
+
+}
+
+
+.card h3 {
+
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 10px;
+
+}
+
+
+.card span {
+
+    font-size: 32px;
+    font-weight: bold;
+    color: #2563eb;
+
+}
+
+
+
+
+
+
+
+
+/* Form */
+
+
+.job-form {
+
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:30px;
+
+}
+
+
+
+.job-form h2 {
+
+    margin-bottom:20px;
+
+}
+
+
+
+form {
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+
+}
+
+
+
+input,
+select {
+
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+
+}
+
+
+
+
+button {
+
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+
+}
+
+
+
+button:hover {
+
+    background:#1d4ed8;
+
+}
+
+
+
+
+
+
+
+
+/* Search Filter */
+
+
+.controls {
+
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+
+}
+
+
+
+.controls input,
+.controls select {
+
+    flex:1;
+
+}
+
+
+
+
+
+
+
+/* Application Cards */
+
+
+.applications {
+
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+
+
+.applications h2 {
+
+    margin-bottom:20px;
+
+}
+
+
+
+.job-card {
+
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+
+.job-info h3 {
+
+    margin-bottom:8px;
+
+}
+
+
+.job-info p {
+
+    color:#666;
+    margin:4px 0;
+
+}
+
+
+
+
+.status {
+
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+
+}
+
+
+
+.Applied {
+
+    background:#dbeafe;
+    color:#2563eb;
+
+}
+
+
+
+.Interview {
+
+    background:#fef3c7;
+    color:#d97706;
+
+}
+
+
+
+.Selected {
+
+    background:#dcfce7;
+    color:#16a34a;
+
+}
+
+
+
+.Rejected {
+
+    background:#fee2e2;
+    color:#dc2626;
+
+}
+
+
+
+
+
+
+
+.actions button {
+
+    margin-left:8px;
+    padding:8px 12px;
+
+}
+
+
+
+.delete {
+
+    background:#dc2626;
+
+}
+
+
+
+.edit {
+
+    background:#16a34a;
+
+}
+
+
+
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:900px){
+
+
+.stats {
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+form {
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+.container {
+
+    margin:20px auto;
+
+}
+
+
+.stats {
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+form {
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.controls {
+
+    flex-direction:column;
+
+}
+
+
+
+.job-card {
+
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+
+}
+
+
+}

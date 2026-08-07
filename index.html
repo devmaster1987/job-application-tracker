@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Job Application Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<header>
+
+<h1>💼 Job Application Tracker</h1>
+
+<p>Track your job search progress easily</p>
+
+</header>
+
+
+
+
+<!-- Dashboard Cards -->
+
+<div class="stats">
+
+
+<div class="card">
+<h3>Total Applications</h3>
+<span id="totalJobs">0</span>
+</div>
+
+
+<div class="card">
+<h3>Interview</h3>
+<span id="interviewJobs">0</span>
+</div>
+
+
+<div class="card">
+<h3>Selected</h3>
+<span id="selectedJobs">0</span>
+</div>
+
+
+<div class="card">
+<h3>Rejected</h3>
+<span id="rejectedJobs">0</span>
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- Add Job Form -->
+
+
+<div class="job-form">
+
+
+<h2>Add Application</h2>
+
+
+<form id="jobForm">
+
+
+<input 
+type="text"
+id="company"
+placeholder="Company Name"
+required>
+
+
+
+<input 
+type="text"
+id="position"
+placeholder="Job Position"
+required>
+
+
+
+<input 
+type="date"
+id="date"
+required>
+
+
+
+<select id="status">
+
+
+<option value="Applied">
+Applied
+</option>
+
+
+<option value="Interview">
+Interview
+</option>
+
+
+<option value="Selected">
+Selected
+</option>
+
+
+<option value="Rejected">
+Rejected
+</option>
+
+
+</select>
+
+
+
+<button type="submit">
+Add Application
+</button>
+
+
+</form>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- Search + Filter -->
+
+
+<div class="controls">
+
+
+<input 
+type="text"
+id="search"
+placeholder="Search company or position...">
+
+
+
+<select id="filter">
+
+
+<option value="All">
+All Status
+</option>
+
+
+<option value="Applied">
+Applied
+</option>
+
+
+<option value="Interview">
+Interview
+</option>
+
+
+<option value="Selected">
+Selected
+</option>
+
+
+<option value="Rejected">
+Rejected
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- Applications List -->
+
+
+<div class="applications">
+
+
+<h2>
+Applications
+</h2>
+
+
+<div id="jobList">
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
